@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3efe4;
+  color: #3b2f22;
+}
+
+header {
+  background: #2f4a2c;
+  color: #f3efe4;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+select {
+  padding: 6px 10px;
+  border: 2px solid #6b8f4e;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 15px;
+}
+
+.info {
+  margin: 0 0 12px;
+  color: #6b5a48;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border-left: 6px solid #4f7a3a;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #2f4a2c;
+}
+
+.height {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #8b5e3c;
+}
+
+.region {
+  margin: 4px 0 0;
+  color: #6b5a48;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 24px 0;
+}
+
+.pagination button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #8b5e3c;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #6b4a2e;
+}
+
+.pagination button.active {
+  background: #2f4a2c;
+}
+
+.pagination button:disabled {
+  background: #c9bfae;
+  cursor: not-allowed;
+}
+
+.chart-box {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.chart-box h2 {
+  margin-top: 0;
+  color: #2f4a2c;
+}
+
+.chart-wrap {
+  position: relative;
+  height: 350px;
+}
